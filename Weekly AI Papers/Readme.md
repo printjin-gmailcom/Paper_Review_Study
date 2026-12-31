@@ -83,4 +83,5 @@
 | 2026.11.05 | Knowledge Graph Lakehouse: A Cloud-Native Architecture for Managing Enterprise Knowledge Graphs at Scale | Knowledge Graph, Data Lakehouse, Contextualized Knowledge Graph, Cloud-Native Architecture, On-Demand KG Generation, Microservices | [paper](https://arxiv.org/abs/2611.04899) |
 | 2026.12.28 | Deriving Actionable Insights from Hybrid Enterprise Data | LLM, Text-to-SQL, Enterprise Analytics, Offline Enrichment, Natural Language Query, Exact Computation, Data Analytics | [paper](https://arxiv.org/abs/2612.40372) |
 | 2026.12.29 | BevoDB: Subsecond Private Information Retrieval on Multi-Terabyte Databases | PIR, Distributed Systems, Cryptography, FHE, Database Optimization, CPU Parallelism | [paper](https://arxiv.org/abs/2612.27817) |
-
+| 2026.12.30 | Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers | AI Agent, Long-Term Memory, RAG, Polyglot Persistence, Knowledge Graph, Vector Database | [paper](https://arxiv.org/abs/2612.36815) |
+| 2026.12.31 | Missing Value Imputation for Sensor Data Streams on Resource-constrained Devices | Missing Value Imputation, Sensor Data Stream, Temporal Neighbor Graph, Edge Computing, IoT, Time Series | [paper](https://arxiv.org/abs/2612.45051) |
